@@ -5,11 +5,11 @@ An end-to-end Machine Learning demand forecasting and dynamic inventory replenis
 
 - **Live Web Application:** [https://freshretailnet-demand-forecasting.vercel.app](https://freshretailnet-demand-forecasting.vercel.app)
 - **Dataset Link:** [FreshRetailNet-50K](https://share.google/2rJLsjpAsgnzYVzNd) 
-- **ML Pipeline Notebook:** [`FreshRetailNet_50K_ML_Forecasting.ipynb`](./FreshRetailNet_50K_ML_Forecasting.ipynb)
+- **ML Pipeline Notebook:** [FreshRetailNet_50K_ML_Forecasting.ipynb](./FreshRetailNet_50K_ML_Forecasting.ipynb)
 
 ---
 
-## Notebook Pipeline Walkthrough (`FreshRetailNet_50K_ML_Forecasting.ipynb`)
+## Notebook Pipeline Walkthrough (FreshRetailNet_50K_ML_Forecasting.ipynb)
 
 The notebook implements a structured **4-Phase, 12-Step** production ML workflow with strict temporal causality (zero data leakage).
 
@@ -168,28 +168,3 @@ Freshretailnet-Demand-Forecasting/
     └── assets/css/main.css                   # Dashboard theme stylesheet
 ```
 
----
-
-## Run Locally
-
-Because the browser uses `fetch()` to load `./public/model_meta.json` and `./public/demand_model.onnx`, serve the folder over a local HTTP server:
-
-```bash
-git clone https://github.com/Twinkle-chauhan08/Freshretailnet-Demand-Forecasting.git
-cd Freshretailnet-Demand-Forecasting
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000` in your browser.
-
----
-
-## Tech Stack
-
-| Layer | Technologies Used |
-| :--- | :--- |
-| **Data Engineering & EDA** | Python 3, Pandas, NumPy, PyArrow, `fsspec`, `huggingface_hub`, Matplotlib, Seaborn |
-| **Machine Learning & XAI** | LightGBM, Scikit-learn (`DecisionTreeRegressor`, `RandomForestRegressor`, `GradientBoostingRegressor`, `OrdinalEncoder`, `RandomizedSearchCV`, `PredefinedSplit`), SHAP |
-| **Model Serialization** | `onnxmltools`, `skl2onnx`, ONNX Runtime (`onnxruntime`, opset 12), JSON (`model_meta.json`) |
-| **Frontend & Inference** | HTML5, CSS3, Vanilla JavaScript (ES6+), ONNX Runtime Web (`ort.min.js` WASM), Chart.js, Bootstrap 5.3.3, Bootstrap Icons, Spark Admin Template (`main.css`) |
-| **Deployment & Hosting** | GitHub, Vercel (Static Edge Hosting) |
