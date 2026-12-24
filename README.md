@@ -1,13 +1,10 @@
 # FreshRetailNet — End-to-End FMCG Demand Forecasting & Inventory Optimization
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel)](https://freshretailnet-demand-forecasting.vercel.app)
-[![Dataset](https://img.shields.io/badge/Dataset-FreshRetailNet--50K-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000)](https://share.google/2rJLsjpAsgnzYVzNd)
-[![Model](https://img.shields.io/badge/Model-LightGBM%20%E2%86%92%20ONNX-15803d?style=for-the-badge)](./public/demand_model.onnx)
 
 An end-to-end Machine Learning demand forecasting and dynamic inventory replenishment system built on **4.5 million daily store–SKU records** from **FreshRetailNet-50K**. The winning **LightGBM** model is exported to **ONNX** (`demand_model.onnx`) and executed **100% client-side in the browser** via ONNX Runtime Web with zero backend server requirements.
 
 - **Live Web Application:** [https://freshretailnet-demand-forecasting.vercel.app](https://freshretailnet-demand-forecasting.vercel.app)
-- **Dataset Link:** [FreshRetailNet-50K](https://share.google/2rJLsjpAsgnzYVzNd) (`hf://datasets/Dingdong-Inc/FreshRetailNet-50K/data/train.parquet`)
+- **Dataset Link:** [FreshRetailNet-50K](https://share.google/2rJLsjpAsgnzYVzNd) 
 - **ML Pipeline Notebook:** [`FreshRetailNet_50K_ML_Forecasting.ipynb`](./FreshRetailNet_50K_ML_Forecasting.ipynb)
 
 ---
